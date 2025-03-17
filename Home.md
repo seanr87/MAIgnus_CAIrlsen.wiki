@@ -6,15 +6,18 @@ This system automatically analyzes your Chess.com games and emails detailed feed
 ---
 
 ## How It Works
-1. Checks for new completed games on Chess.com.
-2. Downloads PGN files automatically.
-3. Analyzes the games with GPT-4 (or GPT-3.5).
-4. Emails you personalized coaching reports.
+1. `game_checker.py`  
+   ➡️ Downloads newly completed games from Chess.com  
+2. `game_analyzer.py`  
+   ➡️ Analyzes PGNs using GPT and generates feedback  
+3. `email_sender.py`  
+   ➡️ Emails the analysis report  
+4. `maignus_bot.py`  
+   ➡️ Automates the full workflow: Check → Analyze → Email → Log  
+5. Task Scheduler*
+   ➡️ Runs the bot daily
 
----
-
-## Table of Contents
-- [Task Scheduler Setup](Task-Scheduler)
+*[Click here for instructions on setting up Task Scheduler](https://github.com/seanr87/MAIgnus_CAIrlsen/wiki/%F0%9F%95%92-Task-Scheduler-Setup)
 
 ---
 
