@@ -14,10 +14,10 @@ This system automatically analyzes your Chess.com games and emails detailed feed
    ➡️ Emails the analysis report  
 4. `maignus_bot.py`  
    ➡️ Automates the full workflow: Check → Analyze → Email → Log  
-5. Task Scheduler*
+5. Task Scheduler***
    ➡️ Runs the bot daily
 
-*[Click here for instructions on setting up Task Scheduler](https://github.com/seanr87/MAIgnus_CAIrlsen/wiki/%F0%9F%95%92-Task-Scheduler-Setup)
+***[Click here](https://github.com/seanr87/MAIgnus_CAIrlsen/wiki/%F0%9F%95%92-Task-Scheduler-Setup) for instructions on setting up Task Scheduler.
 
 ---
 
